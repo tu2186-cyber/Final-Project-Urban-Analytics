@@ -30,15 +30,12 @@ This repository contains the documented code and data behind the final report an
 
 | File | Description |
 |---|---|
-| `Final_Project_MTA.ipynb` | Full analysis, organized by the three analytical steps, with Appendices A–D |
+| `Final_Project_MTA.ipynb` | Full analysis, organized by the three analytical steps |
 | `README.md` | This file: data sources, how to reproduce, parameters, limitations |
 | `requirements.txt` | Python packages |
 | Data files (see Section 3) | The nine input files, stored in the same folder as the notebook |
 | `station_priority_ranking.csv` | Output: ranking of candidate stations (Section 5.1) |
-| `appendix_accessibility_comparison.csv` | Output: Appendix B comparison |
-| `entrance_location_sensitivity.csv` | Output: Appendix C comparison |
-| `nyc_accessible_subway_layers_revised.gpkg` | Output: GeoPackage of all map layers, used for the QGIS maps |
-| `Fort_Hamilton_All_Bus_Routes_Map.png` | Output: neighborhood-scale map (Appendix D) |
+| `Fort_Hamilton_All_Bus_Routes_Map.png` | Output: neighborhood-scale map (Section 5.2 |
 
 ## 3. Data sources
 
@@ -58,42 +55,7 @@ The notebook reads each file by the name below from the **same folder as the not
 | MTA Bus Stops | MTA (NY Open Data) | Dec 2, 2026 | `MTA_Bus_Stops_20261213.geojson` | https://data.ny.gov/d/2ucp-7wg5 |
 | MTA Bus Routes | MTA (NY Open Data) | Dec 2, 2026 | `MTA_Bus_Routes_20261213.geojson` | https://catalog.data.gov/dataset/mta-bus-routes |
 
-**ACS download note.** On data.census.gov, select Table B17024, geography *Census Tract* for Bronx, Kings, New York, Queens and Richmond counties (New York State), year *2024 ACS 5-Year Estimates*, and download as CSV. Use the file ending in `-Data.csv`; the notebook skips its second row (long labels).
-
-## 4. How to reproduce
-
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd <repository-folder>
-   ```
-2. **Create the environment** (Python 3.11 was used)
-   ```bash
-   conda create -n urban-analytics python=3.11
-   conda activate urban-analytics
-   pip install -r requirements.txt
-   ```
-   GeoPandas is easiest to install from conda-forge if `pip` fails: `conda install -c conda-forge geopandas`.
-3. **Check the data.** The nine input files listed in Section 3 are already in the repository folder, next to `Final_Project_MTA.ipynb`. Keep them there and do not rename them. If a file is missing, download it from the link in Section 3 and save it under the exact file name listed.
-4. **Run the notebook** from top to bottom: open `Final_Project_MTA.ipynb` and choose *Restart Kernel and Run All Cells*. Sections depend on earlier ones (for example, Appendix D uses the ranking from Section 5.1), so cells must run in order.
-5. **Outputs** (CSV, GeoPackage and PNG files listed in Section 2) are written to the same folder.
-
-## 5. Key parameters
-
-| Parameter | Value | Variable / location |
-|---|---|---|
-| Low-income definition | Below 200% of the federal poverty level (B17024 columns `_003E`–`_010E`) | Section 2.1 |
-| P / C threshold | 20% low-income share | `THRESHOLD_LOW = 20` (Section 2.1) |
-| ADA rule | A station complex counts as fully ADA accessible only if all its records are ADA = 1 | Section 2.2 |
-| Elevator reliability | Average 24-hour elevator availability ≥ 95% | `THRESHOLD = 0.95` (Section 2.2) |
-| Observation window | Latest 12 months available: Nov 2025 – Oct 2026 | Section 2.2 |
-| Catchment | 0.5-mile straight-line buffer from elevator entrances (station points for candidate stations) | `MILES = 0.5` (Sections 3, 5) |
-| Coverage classes | Fully ≥ 99%, partly > 0% and < 99%, not covered = 0% of tract area | Section 3 |
-| Coordinate system | EPSG:2263 (NY State Plane Long Island, feet) | `CRS` (Section 2.2) |
-
-Sensitivity of these choices is tested in the notebook appendices: elevator-only vs elevator + escalator criteria and P/C thresholds of 20%, 33.6% and 40% (Appendix B), and stations without mapped elevator entrances (Appendix C).
-
-## 6. Limitations
+## 4. Limitations
 
 - **Distance-based access:** straight-line 0.5-mile catchments, not actual walking routes, street conditions or travel times.
 - **Missing entrance data:** 38 of the 103 eligible stations have no mapped elevator entrance and are excluded from the catchments; with station-location proxies the P/C gap remains negative but shrinks (−5.46 → −3.09 points).

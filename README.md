@@ -35,7 +35,6 @@ This repository contains the documented code and data behind the final report an
 | `requirements.txt` | Python packages |
 | Data files (see Section 3) | The nine input files, stored in the same folder as the notebook |
 | `station_priority_ranking.csv` | Output: ranking of candidate stations (Section 5.1) |
-| `Fort_Hamilton_All_Bus_Routes_Map.png` | Output: neighborhood-scale map (Section 5.2 |
 
 ## 3. Data sources
 

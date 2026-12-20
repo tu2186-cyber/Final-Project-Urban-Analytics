@@ -1,0 +1,13 @@
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Files larger than 100 MB cannot be pushed to GitHub.
+# If a data or output file is too large, list it here and link to it in README.md instead, e.g.:
+# MTA_Bus_Routes_20261213.geojson

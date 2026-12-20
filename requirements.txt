@@ -1,0 +1,11 @@
+# Python 3.11
+# For exact reproducibility, replace this list with the output of `pip freeze`
+# from the environment used to run the notebook.
+numpy
+pandas
+geopandas>=1.0
+shapely>=2.0
+pyogrio
+matplotlib
+scipy
+jupyter

@@ -1,0 +1,330 @@
+complex_id,stop_name,borough,status,low_kids_gained,Childcare,Pre-K,rank,intervention_type
+62,55 St,Bk,Not fully ADA accessible,6739.546180896903,48,9,1,ADA infrastructure improvement
+61,50 St,Bk,Not fully ADA accessible,6479.101417744776,56,20,2,ADA infrastructure improvement
+60,Fort Hamilton Pkwy,Bk,Not fully ADA accessible,3479.0584118839834,42,17,3,ADA infrastructure improvement
+368,Morrison Av-Soundview,Bx,Not fully ADA accessible,3285.473792672676,6,6,4,ADA infrastructure improvement
+434,3 Av-149 St,Bx,ADA accessible + elevator < 95%,3055.755190859038,12,16,5,Elevator reliability improvement
+369,Elder Av,Bx,Not fully ADA accessible,2716.0116468659116,8,8,6,ADA infrastructure improvement
+347,Saratoga Av,Bk,Not fully ADA accessible,2694.9278237892504,9,9,7,ADA infrastructure improvement
+367,St Lawrence Av,Bx,Not fully ADA accessible,2654.023407931399,4,6,8,ADA infrastructure improvement
+245,18 Av,Bk,Not fully ADA accessible,2566.655443549801,23,8,9,ADA infrastructure improvement
+348,Rockaway Av,Bk,Not fully ADA accessible,2509.7673329067566,11,11,10,ADA infrastructure improvement
+150,155 St,M,Not fully ADA accessible,2472.6289204137347,8,14,11,ADA infrastructure improvement
+288,Myrtle-Willoughby Avs,Bk,Not fully ADA accessible,2433.2359345062914,19,11,12,ADA infrastructure improvement
+220,155 St,M,Not fully ADA accessible,2384.487906786717,6,12,13,ADA infrastructure improvement
+287,Flushing Av,Bk,Not fully ADA accessible,2368.4383476444973,18,3,14,ADA infrastructure improvement
+244,Ditmas Av,Bk,Not fully ADA accessible,2356.9756971808106,25,9,15,ADA infrastructure improvement
+151,145 St,M,Not fully ADA accessible,2203.3055786616883,8,14,16,ADA infrastructure improvement
+376,Brook Av,Bx,Not fully ADA accessible,2152.4789999230034,8,17,17,ADA infrastructure improvement
+76,Bay Pkwy,Bk,Not fully ADA accessible,2149.1749265607496,14,11,18,ADA infrastructure improvement
+188,Euclid Av,Bk,ADA accessible + elevator < 95%,2073.5483225679295,9,11,19,Elevator reliability improvement
+289,Bedford-Nostrand Avs,Bk,Not fully ADA accessible,2070.2190209428904,23,14,20,ADA infrastructure improvement
+189,Grant Av,Bk,Not fully ADA accessible,2014.85731808619,3,4,21,ADA infrastructure improvement
+74,18 Av,Bk,Not fully ADA accessible,2009.155664945541,21,10,22,ADA infrastructure improvement
+134,Sutter Av,Bk,Not fully ADA accessible,2003.7767251012028,10,14,23,ADA infrastructure improvement
+394,110 St,M,Not fully ADA accessible,1986.0290780068206,18,24,24,ADA infrastructure improvement
+349,Junius St,Bk,Not fully ADA accessible,1982.0501748590573,15,17,25,ADA infrastructure improvement
+427,West Farms Sq-E Tremont Av,Bx,Not fully ADA accessible,1976.5786692661989,7,8,26,ADA infrastructure improvement
+75,20 Av,Bk,Not fully ADA accessible,1961.2241858342736,13,13,27,ADA infrastructure improvement
+377,3 Av-138 St,Bx,Not fully ADA accessible,1907.4504472499145,6,15,28,ADA infrastructure improvement
+246,Avenue I,Bk,Not fully ADA accessible,1886.2675877212323,16,7,29,ADA infrastructure improvement
+72,Fort Hamilton Pkwy,Bk,Not fully ADA accessible,1859.597281468472,27,9,30,ADA infrastructure improvement
+248,Avenue N,Bk,Not fully ADA accessible,1820.201516130972,12,7,31,ADA infrastructure improvement
+365,Castle Hill Av,Bx,Not fully ADA accessible,1753.2235877174296,5,11,32,ADA infrastructure improvement
+249,Avenue P,Bk,Not fully ADA accessible,1732.5081014696075,9,5,33,ADA infrastructure improvement
+303,157 St,M,Not fully ADA accessible,1728.716089082531,5,8,34,ADA infrastructure improvement
+218,167 St,Bx,Not fully ADA accessible,1716.8050906263754,4,8,35,ADA infrastructure improvement
+433,Jackson Av,Bx,Not fully ADA accessible,1704.0229561817125,9,8,36,ADA infrastructure improvement
+428,174 St,Bx,Not fully ADA accessible,1699.7781836449747,7,15,37,ADA infrastructure improvement
+453,82 St-Jackson Hts,Q,Not fully ADA accessible,1673.9967811457682,9,12,38,ADA infrastructure improvement
+422,Burke Av,Bx,Not fully ADA accessible,1641.6775550387601,7,7,39,ADA infrastructure improvement
+266,Elmhurst Av,Q,Not fully ADA accessible,1611.8910985002353,8,9,40,ADA infrastructure improvement
+346,Sutter Av-Rutland Rd,Bk,Not fully ADA accessible,1607.4875007004614,7,6,41,ADA infrastructure improvement
+187,Shepherd Av,Bk,Not fully ADA accessible,1580.8038421840026,8,11,42,ADA infrastructure improvement
+149,163 St-Amsterdam Av,M,Not fully ADA accessible,1524.9106844102696,6,12,43,ADA infrastructure improvement
+59,9 Av,Bk,Not fully ADA accessible,1524.2962735150975,23,10,44,ADA infrastructure improvement
+87,Crescent St,Bk,Not fully ADA accessible,1501.830958960626,6,4,45,ADA infrastructure improvement
+437,145 St,M,Not fully ADA accessible,1462.2561727171014,4,8,46,ADA infrastructure improvement
+441,110 St-Malcolm X Plaza,M,Not fully ADA accessible,1450.4242017350377,14,15,47,ADA infrastructure improvement
+247,Bay Pkwy,Bk,Not fully ADA accessible,1433.866267316384,10,9,48,ADA infrastructure improvement
+391,138 St-Grand Concourse,Bx,Not fully ADA accessible,1421.2220716018494,5,7,49,ADA infrastructure improvement
+350,Pennsylvania Av,Bk,Not fully ADA accessible,1416.262460418245,9,13,50,ADA infrastructure improvement
+113,Knickerbocker Av,Bk,Not fully ADA accessible,1409.8627115592599,16,17,51,ADA infrastructure improvement
+290,Classon Av,Bk,Not fully ADA accessible,1405.0303644302908,22,12,52,ADA infrastructure improvement
+432,Prospect Av,Bx,Not fully ADA accessible,1390.1836359979143,4,7,53,ADA infrastructure improvement
+46,Cortelyou Rd,Bk,Not fully ADA accessible,1382.1976090912221,12,10,54,ADA infrastructure improvement
+604,161 St-Yankee Stadium,Bx,ADA accessible + elevator < 95%,1370.0138268061226,5,11,55,Elevator reliability improvement
+50,Avenue M,Bk,Not fully ADA accessible,1369.8035847438043,13,11,56,ADA infrastructure improvement
+449,111 St,Q,Not fully ADA accessible,1365.175593490933,5,4,57,ADA infrastructure improvement
+393,116 St,M,Not fully ADA accessible,1353.1836313268839,16,18,58,ADA infrastructure improvement
+52,Avenue U,Bk,Not fully ADA accessible,1351.5344530724203,11,7,59,ADA infrastructure improvement
+344,Kingston Av,Bk,Not fully ADA accessible,1329.6856845485054,8,7,60,ADA infrastructure improvement
+353,President St-Medgar Evers College,Bk,Not fully ADA accessible,1321.734892870453,18,15,61,ADA infrastructure improvement
+304,145 St,M,Not fully ADA accessible,1314.6521234158845,4,5,62,ADA infrastructure improvement
+354,Sterling St,Bk,Not fully ADA accessible,1310.8393804386083,16,13,63,ADA infrastructure improvement
+370,Whitlock Av,Bx,Not fully ADA accessible,1298.293330844162,3,3,64,ADA infrastructure improvement
+49,Avenue J,Bk,Not fully ADA accessible,1296.722362604172,10,7,65,ADA infrastructure improvement
+395,103 St,M,Not fully ADA accessible,1286.0489678177498,12,17,66,ADA infrastructure improvement
+443,Baychester Av,Bx,Not fully ADA accessible,1231.2143325511872,1,4,67,ADA infrastructure improvement
+450,103 St-Corona Plaza,Q,Not fully ADA accessible,1204.719456452679,6,3,68,ADA infrastructure improvement
+88,Norwood Av,Bk,Not fully ADA accessible,1204.1715704928001,8,9,69,ADA infrastructure improvement
+111,Seneca Av,Q,Not fully ADA accessible,1203.5029660561765,6,7,70,ADA infrastructure improvement
+364,Zerega Av,Bx,Not fully ADA accessible,1196.4691137872194,3,7,71,ADA infrastructure improvement
+89,Cleveland St,Bk,Not fully ADA accessible,1193.7512475799665,8,9,72,ADA infrastructure improvement
+77,Kings Hwy,Bk,Not fully ADA accessible,1193.7464466461086,11,5,73,ADA infrastructure improvement
+452,90 St-Elmhurst Av,Q,Not fully ADA accessible,1192.6018612353305,3,4,74,ADA infrastructure improvement
+420,219 St,Bx,Not fully ADA accessible,1189.0376698510458,5,4,75,ADA infrastructure improvement
+55,Brighton Beach,Bk,Not fully ADA accessible,1181.3372285980597,16,13,76,ADA infrastructure improvement
+251,Avenue U,Bk,Not fully ADA accessible,1171.6089913620133,8,6,77,ADA infrastructure improvement
+252,Avenue X,Bk,Not fully ADA accessible,1170.6340518807126,8,5,78,ADA infrastructure improvement
+190,80 St,Q,Not fully ADA accessible,1160.424516093855,3,3,79,ADA infrastructure improvement
+45,Beverley Rd,Bk,Not fully ADA accessible,1159.5752464701297,12,9,80,ADA infrastructure improvement
+110,Forest Av,Q,Not fully ADA accessible,1143.460032269763,6,7,81,ADA infrastructure improvement
+343,Nostrand Av,Bk,Not fully ADA accessible,1142.034309690967,16,13,82,ADA infrastructure improvement
+208,Beach 25 St,Q,Not fully ADA accessible,1125.9682629053975,4,4,83,ADA infrastructure improvement
+263,63 Dr-Rego Park,Q,Not fully ADA accessible,1120.4763819289174,12,8,84,ADA infrastructure improvement
+440,116 St,M,Not fully ADA accessible,1117.4145323773832,10,9,85,ADA infrastructure improvement
+210,Norwood-205 St,Bx,Not fully ADA accessible,1113.1257098042747,2,5,86,ADA infrastructure improvement
+136,New Lots Av,Bk,Not fully ADA accessible,1109.2420786177017,8,10,87,ADA infrastructure improvement
+155,Cathedral Pkwy (110 St),M,Not fully ADA accessible,1072.618165918988,9,8,88,ADA infrastructure improvement
+300,191 St,M,Not fully ADA accessible,1070.9456420619513,11,9,89,ADA infrastructure improvement
+351,Van Siclen Av,Bk,Not fully ADA accessible,1064.7961906590913,8,12,90,ADA infrastructure improvement
+44,Church Av,Bk,ADA accessible + elevator < 95%,1054.829800261732,7,7,91,Elevator reliability improvement
+64,71 St,Bk,Not fully ADA accessible,1052.612703973504,20,9,92,ADA infrastructure improvement
+352,New Lots Av,Bk,Not fully ADA accessible,1043.9966336551308,7,8,93,ADA infrastructure improvement
+375,Cypress Av,Bx,Not fully ADA accessible,1038.3983278036164,4,10,94,ADA infrastructure improvement
+127,DeKalb Av,Bk,Not fully ADA accessible,1027.2273451152168,9,10,95,ADA infrastructure improvement
+183,Rockaway Av,Bk,Not fully ADA accessible,1023.3757244072488,5,11,96,ADA infrastructure improvement
+114,Central Av,Bk,Not fully ADA accessible,1017.3916107835323,8,12,97,ADA infrastructure improvement
+388,167 St,Bx,Not fully ADA accessible,1001.6715893385411,3,7,98,ADA infrastructure improvement
+65,79 St,Bk,Not fully ADA accessible,998.879117690865,10,9,99,ADA infrastructure improvement
+265,Grand Av-Newtown,Q,Not fully ADA accessible,981.5951953533921,12,11,100,ADA infrastructure improvement
+264,Woodhaven Blvd,Q,Not fully ADA accessible,965.6773862355276,9,9,101,ADA infrastructure improvement
+53,Neck Rd,Bk,Not fully ADA accessible,964.0414246486838,12,7,102,ADA infrastructure improvement
+78,Avenue U,Bk,Not fully ADA accessible,954.0777209885705,10,6,103,ADA infrastructure improvement
+423,Allerton Av,Bx,Not fully ADA accessible,949.5058909277459,1,3,104,ADA infrastructure improvement
+96,Kosciuszko St,Bk,Not fully ADA accessible,938.6155193843292,8,16,105,ADA infrastructure improvement
+133,Atlantic Av,Bk,Not fully ADA accessible,936.661751065104,5,6,106,ADA infrastructure improvement
+80,121 St,Q,Not fully ADA accessible,914.4052235037882,2,8,107,ADA infrastructure improvement
+186,Van Siclen Av,Bk,Not fully ADA accessible,912.59265967495,5,7,108,ADA infrastructure improvement
+385,176 St,Bx,Not fully ADA accessible,893.3305940058333,2,5,109,ADA infrastructure improvement
+47,Newkirk Plaza,Bk,Not fully ADA accessible,878.797275819126,8,8,110,ADA infrastructure improvement
+95,Gates Av,Bk,Not fully ADA accessible,869.4046964574377,9,15,111,ADA infrastructure improvement
+56,Ocean Pkwy,Bk,Not fully ADA accessible,864.4265321099098,10,10,112,ADA infrastructure improvement
+431,Intervale Av,Bx,Not fully ADA accessible,859.5390459337383,2,2,113,ADA infrastructure improvement
+258,Briarwood,Q,Not fully ADA accessible,844.4375197515693,6,6,114,ADA infrastructure improvement
+217,170 St,Bx,Not fully ADA accessible,844.2191973768107,3,5,115,ADA infrastructure improvement
+253,Neptune Av,Bk,Not fully ADA accessible,843.338798774056,9,7,116,ADA infrastructure improvement
+79,86 St,Bk,Not fully ADA accessible,837.318087586119,7,7,117,ADA infrastructure improvement
+99,Lorimer St,Bk,Not fully ADA accessible,835.6502903034016,2,0,118,ADA infrastructure improvement
+100,Hewes St,Bk,Not fully ADA accessible,822.9657317328451,2,0,119,ADA infrastructure improvement
+207,Beach 36 St,Q,Not fully ADA accessible,822.5178852781419,2,4,120,ADA infrastructure improvement
+257,Sutphin Blvd,Q,Not fully ADA accessible,813.3415385265758,4,4,121,ADA infrastructure improvement
+156,103 St,M,Not fully ADA accessible,810.0094501843157,20,10,122,ADA infrastructure improvement
+129,Halsey St,Q,Not fully ADA accessible,789.8475514897049,4,9,123,ADA infrastructure improvement
+286,Broadway,Bk,Not fully ADA accessible,785.9259799531671,3,0,124,ADA infrastructure improvement
+90,Van Siclen Av,Bk,Not fully ADA accessible,781.9148935958406,3,5,125,ADA infrastructure improvement
+268,65 St,Q,Not fully ADA accessible,754.622590858063,4,7,126,ADA infrastructure improvement
+605,168 St,M,Not fully ADA accessible,745.6558998124266,4,5,127,ADA infrastructure improvement
+85,75 St-Elderts Ln,Q,Not fully ADA accessible,743.6766996780079,0,4,128,ADA infrastructure improvement
+5,36 Av,Q,Not fully ADA accessible,742.4012814192691,3,5,129,ADA infrastructure improvement
+86,Cypress Hills,Bk,Not fully ADA accessible,741.4543135005124,2,2,130,ADA infrastructure improvement
+301,181 St,M,Not fully ADA accessible,727.4254203430492,4,4,131,ADA infrastructure improvement
+429,Freeman St,Bx,Not fully ADA accessible,726.8390076005762,4,7,132,ADA infrastructure improvement
+66,18 Av,Bk,Not fully ADA accessible,726.5080606432394,8,8,133,ADA infrastructure improvement
+145,190 St,M,Not fully ADA accessible,718.34446694938,8,5,134,ADA infrastructure improvement
+97,Myrtle Av,Bk,Not fully ADA accessible,714.934672189761,3,8,135,ADA infrastructure improvement
+425,Bronx Park East,Bx,Not fully ADA accessible,704.7808720477557,2,1,136,ADA infrastructure improvement
+306,125 St,M,Not fully ADA accessible,700.4439580467673,3,1,137,ADA infrastructure improvement
+309,103 St,M,Not fully ADA accessible,690.2135730106475,23,11,138,ADA infrastructure improvement
+84,85 St-Forest Pkwy,Q,Not fully ADA accessible,688.7211958546385,2,6,139,ADA infrastructure improvement
+271,Steinway St,Q,Not fully ADA accessible,686.602251956342,3,2,140,ADA infrastructure improvement
+57,W 8 St-NY Aquarium,Bk,Not fully ADA accessible,686.602022827282,6,5,141,ADA infrastructure improvement
+94,Halsey St,Bk,Not fully ADA accessible,686.4422019611482,8,16,142,ADA infrastructure improvement
+455,69 St,Q,Not fully ADA accessible,677.7487677903383,7,8,143,ADA infrastructure improvement
+458,46 St-Bliss St,Q,Not fully ADA accessible,676.3249476944659,7,8,144,ADA infrastructure improvement
+81,111 St,Q,Not fully ADA accessible,674.1540735262297,2,7,145,ADA infrastructure improvement
+206,Beach 44 St,Q,Not fully ADA accessible,673.189735982151,2,4,146,ADA infrastructure improvement
+4,Broadway,Q,Not fully ADA accessible,672.4758647068902,7,4,147,ADA infrastructure improvement
+386,Mt Eden Av,Bx,Not fully ADA accessible,670.6855086172084,3,3,148,ADA infrastructure improvement
+379,Mosholu Pkwy,Bx,ADA accessible + elevator < 95%,666.4300001854622,2,5,149,Elevator reliability improvement
+384,Burnside Av,Bx,Not fully ADA accessible,660.147649868398,1,5,150,ADA infrastructure improvement
+109,Fresh Pond Rd,Q,Not fully ADA accessible,655.8724752873273,6,4,151,ADA infrastructure improvement
+93,Chauncey St,Bk,Not fully ADA accessible,642.6454972944412,3,9,152,ADA infrastructure improvement
+152,135 St,M,Not fully ADA accessible,637.333769057319,2,5,153,ADA infrastructure improvement
+270,46 St,Q,Not fully ADA accessible,634.0941535158619,4,8,154,ADA infrastructure improvement
+157,96 St,M,Not fully ADA accessible,633.6565451423347,28,9,155,ADA infrastructure improvement
+214,182-183 Sts,Bx,Not fully ADA accessible,631.4242572379426,2,4,156,ADA infrastructure improvement
+362,Middletown Rd,Bx,Not fully ADA accessible,630.735719046206,4,2,157,ADA infrastructure improvement
+182,Ralph Av,Bk,Not fully ADA accessible,629.5515083177504,4,10,158,ADA infrastructure improvement
+625,Delancey St-Essex St,M,Not fully ADA accessible,614.4624521264902,17,19,159,ADA infrastructure improvement
+419,225 St,Bx,Not fully ADA accessible,612.0232051237576,5,4,160,ADA infrastructure improvement
+43,Parkside Av,Bk,Not fully ADA accessible,611.0101785597512,9,3,161,ADA infrastructure improvement
+154,116 St,M,Not fully ADA accessible,594.0953295919591,7,5,162,ADA infrastructure improvement
+191,88 St,Q,Not fully ADA accessible,579.8666098533452,6,5,163,ADA infrastructure improvement
+82,104 St,Q,Not fully ADA accessible,579.4954515583228,1,7,164,ADA infrastructure improvement
+262,67 Av,Q,Not fully ADA accessible,575.8260070609343,11,4,165,ADA infrastructure improvement
+67,20 Av,Bk,Not fully ADA accessible,568.6699066775674,2,2,166,ADA infrastructure improvement
+621,Broadway Junction,Bk,Not fully ADA accessible,564.4429583093038,5,7,167,ADA infrastructure improvement
+234,East Broadway,M,Not fully ADA accessible,561.0094468752875,13,13,168,ADA infrastructure improvement
+374,E 143 St-St Mary's St,Bx,Not fully ADA accessible,554.8924015614778,1,4,169,ADA infrastructure improvement
+185,Liberty Av,Bk,Not fully ADA accessible,553.5355159266638,4,6,170,ADA infrastructure improvement
+180,Kingston-Throop Avs,Bk,Not fully ADA accessible,548.7902704036642,5,9,171,ADA infrastructure improvement
+358,Newkirk Av-Little Haiti,Bk,Not fully ADA accessible,545.6021726444325,4,4,172,ADA infrastructure improvement
+459,40 St-Lowery St,Q,Not fully ADA accessible,545.1914344299896,6,8,173,ADA infrastructure improvement
+179,Nostrand Av,Bk,Not fully ADA accessible,535.9751329070344,10,10,174,ADA infrastructure improvement
+457,52 St,Q,Not fully ADA accessible,524.0212392956568,9,8,175,ADA infrastructure improvement
+357,Beverly Rd,Bk,Not fully ADA accessible,519.612254965689,4,4,176,ADA infrastructure improvement
+69,25 Av,Bk,Not fully ADA accessible,508.181952083823,5,5,177,ADA infrastructure improvement
+442,Eastchester-Dyre Av,Bx,Not fully ADA accessible,504.97635794156076,2,3,178,ADA infrastructure improvement
+279,Sutphin Blvd-Archer Av-JFK Airport,Q,ADA accessible + elevator < 95%,503.96925726330255,2,2,179,Elevator reliability improvement
+355,Winthrop St,Bk,Not fully ADA accessible,497.75072243026307,12,8,180,ADA infrastructure improvement
+378,Woodlawn,Bx,Not fully ADA accessible,492.98679431896886,2,3,181,ADA infrastructure improvement
+70,Bay 50 St,Bk,Not fully ADA accessible,481.5529121041293,5,5,182,ADA infrastructure improvement
+361,Buhre Av,Bx,Not fully ADA accessible,478.19861423386226,1,3,183,ADA infrastructure improvement
+33,45 St,Bk,Not fully ADA accessible,469.38332146462943,8,8,184,ADA infrastructure improvement
+91,Alabama Av,Bk,Not fully ADA accessible,465.9528061682439,6,4,185,ADA infrastructure improvement
+311,86 St,M,Not fully ADA accessible,455.28646715561115,27,11,186,ADA infrastructure improvement
+126,Jefferson St,Bk,Not fully ADA accessible,454.34285068768367,4,6,187,ADA infrastructure improvement
+158,86 St,M,Not fully ADA accessible,444.3134712177192,20,9,188,ADA infrastructure improvement
+131,Bushwick Av-Aberdeen St,Bk,Not fully ADA accessible,440.95689423273313,3,7,189,ADA infrastructure improvement
+137,East 105 St,Bk,Not fully ADA accessible,439.23756572702865,6,6,190,ADA infrastructure improvement
+446,Morris Park,Bx,Not fully ADA accessible,438.2061280762392,2,3,191,ADA infrastructure improvement
+256,Parsons Blvd,Q,Not fully ADA accessible,433.50355138646677,3,4,192,ADA infrastructure improvement
+255,169 St,Q,Not fully ADA accessible,419.46073994054115,1,2,193,ADA infrastructure improvement
+291,Clinton-Washington Avs,Bk,Not fully ADA accessible,417.94687230495333,22,7,194,ADA infrastructure improvement
+193,104 St,Q,Not fully ADA accessible,415.082607240778,3,6,195,ADA infrastructure improvement
+194,111 St,Q,Not fully ADA accessible,414.41517777009716,0,5,196,ADA infrastructure improvement
+213,Fordham Rd,Bx,Not fully ADA accessible,407.722039033764,2,0,197,ADA infrastructure improvement
+308,Cathedral Pkwy (110 St),M,Not fully ADA accessible,403.74504140059133,12,7,198,ADA infrastructure improvement
+37,77 St,Bk,Not fully ADA accessible,395.5111237862267,4,2,199,ADA infrastructure improvement
+36,Bay Ridge Av,Bk,Not fully ADA accessible,389.77925440238425,4,2,200,ADA infrastructure improvement
+503,Stapleton,SI,Not fully ADA accessible,388.69031615265845,3,3,201,ADA infrastructure improvement
+336,Hoyt St,Bk,Not fully ADA accessible,388.5117609862076,20,6,202,ADA infrastructure improvement
+205,Beach 60 St,Q,Not fully ADA accessible,386.56070751826365,0,3,203,ADA infrastructure improvement
+620,Court St,Bk,Not fully ADA accessible,385.4203039837009,28,7,204,ADA infrastructure improvement
+502,Tompkinsville,SI,Not fully ADA accessible,367.84772174185207,3,3,205,ADA infrastructure improvement
+130,Wilson Av,Bk,Not fully ADA accessible,343.59411073837185,1,6,206,ADA infrastructure improvement
+504,Clifton,SI,Not fully ADA accessible,332.8853092635485,1,3,207,ADA infrastructure improvement
+445,Pelham Pkwy,Bx,Not fully ADA accessible,325.96060778004664,1,4,208,ADA infrastructure improvement
+448,Mets-Willets Point,Q,Not fully ADA accessible,323.31160663219,0,0,209,ADA infrastructure improvement
+200,Beach 90 St,Q,Not fully ADA accessible,319.27727049366274,3,3,210,ADA infrastructure improvement
+173,High St,Bk,Not fully ADA accessible,317.7231707243759,19,5,211,ADA infrastructure improvement
+216,174-175 Sts,Bx,Not fully ADA accessible,306.623802907352,1,1,212,ADA infrastructure improvement
+32,36 St,Bk,Not fully ADA accessible,301.04886657831963,3,5,213,ADA infrastructure improvement
+34,53 St,Bk,Not fully ADA accessible,295.4921946073287,5,4,214,ADA infrastructure improvement
+236,Bergen St,Bk,Not fully ADA accessible,295.3394566519245,16,8,215,ADA infrastructure improvement
+626,Botanic Garden,Bk,Not fully ADA accessible,292.90062731859626,9,9,216,ADA infrastructure improvement
+235,York St,Bk,Not fully ADA accessible,291.97301874133615,11,4,217,ADA infrastructure improvement
+177,Clinton-Washington Avs,Bk,Not fully ADA accessible,286.05025844594803,17,4,218,ADA infrastructure improvement
+383,183 St,Bx,Not fully ADA accessible,281.8799211107312,1,1,219,ADA infrastructure improvement
+201,Beach 98 St,Q,Not fully ADA accessible,279.402874082779,2,2,220,ADA infrastructure improvement
+312,79 St,M,Not fully ADA accessible,268.40411529815515,10,8,221,ADA infrastructure improvement
+175,Hoyt-Schermerhorn Sts,Bk,Not fully ADA accessible,262.80084669322804,16,6,222,ADA infrastructure improvement
+202,Beach 105 St,Q,Not fully ADA accessible,259.6626032617418,0,2,223,ADA infrastructure improvement
+337,Nevins St,Bk,Not fully ADA accessible,249.19273764010046,8,3,224,ADA infrastructure improvement
+460,33 St-Rawson St,Q,Not fully ADA accessible,243.22213923163326,3,4,225,ADA infrastructure improvement
+144,Dyckman St,M,Not fully ADA accessible,242.8891916204581,4,3,226,ADA infrastructure improvement
+231,Grand St,M,Not fully ADA accessible,240.45135762753983,10,9,227,ADA infrastructure improvement
+3,30 Av,Q,Not fully ADA accessible,240.2950273870824,5,3,228,ADA infrastructure improvement
+159,81 St-Museum of Natural History,M,Not fully ADA accessible,233.47690606943758,10,6,229,ADA infrastructure improvement
+396,96 St,M,Not fully ADA accessible,230.85278075266524,4,3,230,ADA infrastructure improvement
+505,Grasmere,SI,Not fully ADA accessible,216.25888653875109,1,3,231,ADA infrastructure improvement
+334,Clark St,Bk,Not fully ADA accessible,207.24845741033494,21,4,232,ADA infrastructure improvement
+294,238 St,Bx,Not fully ADA accessible,183.50514320253828,5,3,233,ADA infrastructure improvement
+514,Eltingville,SI,Not fully ADA accessible,181.76344541293943,4,1,234,ADA infrastructure improvement
+272,36 St,Q,Not fully ADA accessible,180.50717988886922,1,1,235,ADA infrastructure improvement
+511,Oakwood Heights,SI,Not fully ADA accessible,180.05400203696271,2,2,236,ADA infrastructure improvement
+6,39 Av-Dutch Kills,Q,Not fully ADA accessible,174.5417792072959,0,0,237,ADA infrastructure improvement
+237,Carroll St,Bk,Not fully ADA accessible,173.9925607205403,16,6,238,ADA infrastructure improvement
+307,116 St-Columbia University,M,Not fully ADA accessible,171.75972964514278,12,5,239,ADA infrastructure improvement
+232,2 Av,M,Not fully ADA accessible,171.23257330072528,7,7,240,ADA infrastructure improvement
+293,Van Cortlandt Park-242 St,Bx,Not fully ADA accessible,167.1155064522312,6,3,241,ADA infrastructure improvement
+30,Prospect Av,Bk,Not fully ADA accessible,164.5615834231881,4,6,242,ADA infrastructure improvement
+506,Old Town,SI,Not fully ADA accessible,157.80415207137628,2,3,243,ADA infrastructure improvement
+238,Smith-9 Sts,Bk,Not fully ADA accessible,156.9968769155152,8,4,244,ADA infrastructure improvement
+296,Marble Hill-225 St,M,Not fully ADA accessible,156.60173161238285,3,0,245,ADA infrastructure improvement
+196,Aqueduct Racetrack,Q,ADA accessible + elevator < 95%,155.21793498612942,1,0,246,Elevator reliability improvement
+31,25 St,Bk,Not fully ADA accessible,150.7108873420075,3,5,247,ADA infrastructure improvement
+197,Aqueduct-N Conduit Av,Q,Not fully ADA accessible,149.6540754056186,0,0,248,ADA infrastructure improvement
+103,Bowery,M,Not fully ADA accessible,148.20882896975564,7,6,249,ADA infrastructure improvement
+416,Wakefield-241 St,Bx,Not fully ADA accessible,146.38238379804793,0,2,250,ADA infrastructure improvement
+508,Jefferson Av,SI,Not fully ADA accessible,142.7318208701556,2,3,251,ADA infrastructure improvement
+512,Bay Terrace,SI,Not fully ADA accessible,138.70992538247853,2,2,252,ADA infrastructure improvement
+417,Nereid Av,Bx,Not fully ADA accessible,136.55021393941615,1,3,253,ADA infrastructure improvement
+509,Grant City,SI,Not fully ADA accessible,128.73962684818875,4,5,254,ADA infrastructure improvement
+297,215 St,M,Not fully ADA accessible,125.02772502965075,1,0,255,ADA infrastructure improvement
+372,Longwood Av,Bx,Not fully ADA accessible,120.40849611301162,0,0,256,ADA infrastructure improvement
+292,Fulton St,Bk,Not fully ADA accessible,118.56190628746744,8,2,257,ADA infrastructure improvement
+1,Astoria-Ditmars Blvd,Q,Not fully ADA accessible,117.13657012810495,6,6,258,ADA infrastructure improvement
+298,207 St,M,Not fully ADA accessible,106.94738041396174,2,2,259,ADA infrastructure improvement
+125,Morgan Av,Bk,Not fully ADA accessible,92.45865560167626,1,1,260,ADA infrastructure improvement
+381,Kingsbridge Rd,Bx,Not fully ADA accessible,91.32416620185433,0,0,261,ADA infrastructure improvement
+403,33 St,M,Not fully ADA accessible,89.0793235792697,1,1,262,ADA infrastructure improvement
+515,Annadale,SI,Not fully ADA accessible,70.01410852562819,1,1,263,ADA infrastructure improvement
+518,Pleasant Plains,SI,Not fully ADA accessible,63.72595920095621,2,2,264,ADA infrastructure improvement
+162,50 St,M,Not fully ADA accessible,59.103297666214615,3,0,265,ADA infrastructure improvement
+28,Union St,Bk,Not fully ADA accessible,53.60425208503328,8,3,266,ADA infrastructure improvement
+176,Lafayette Av,Bk,Not fully ADA accessible,52.95003905217802,9,2,267,ADA infrastructure improvement
+519,Richmond Valley,SI,Not fully ADA accessible,45.86646012683505,1,0,268,ADA infrastructure improvement
+608,4 Av-9 St,Bk,Not fully ADA accessible,39.9611991432043,2,2,269,ADA infrastructure improvement
+464,Vernon Blvd-Jackson Av,Q,Not fully ADA accessible,38.57463363294343,15,3,270,ADA infrastructure improvement
+612,Lexington Av/53 St,M,ADA accessible + elevator < 95%,34.9463692884242,8,0,271,Elevator reliability improvement
+324,Houston St,M,Not fully ADA accessible,34.61669209260979,1,0,272,ADA infrastructure improvement
+463,Hunters Point Av,Q,Not fully ADA accessible,32.76048263155745,11,2,273,ADA infrastructure improvement
+282,21 St,Q,Not fully ADA accessible,32.674232933152375,13,3,274,ADA infrastructure improvement
+168,Spring St,M,Not fully ADA accessible,32.55507555991773,1,0,275,ADA infrastructure improvement
+325,Canal St,M,Not fully ADA accessible,31.465086169306325,1,0,276,ADA infrastructure improvement
+339,Bergen St,Bk,Not fully ADA accessible,31.334017918366825,7,2,277,ADA infrastructure improvement
+326,Franklin St,M,Not fully ADA accessible,30.89939958285551,1,0,278,ADA infrastructure improvement
+169,Canal St,M,Not fully ADA accessible,30.63606243376098,1,0,279,ADA infrastructure improvement
+606,Court Sq-23 St,Q,Not fully ADA accessible,30.59770218428356,5,0,280,ADA infrastructure improvement
+517,Prince's Bay,SI,Not fully ADA accessible,28.535285215295293,1,1,281,ADA infrastructure improvement
+516,Huguenot,SI,Not fully ADA accessible,28.437912749402265,2,1,282,ADA infrastructure improvement
+380,Bedford Park Blvd-Lehman College,Bx,Not fully ADA accessible,27.246656031862933,0,0,283,ADA infrastructure improvement
+41,7 Av,Bk,Not fully ADA accessible,23.993501385515557,7,2,284,ADA infrastructure improvement
+398,77 St,M,Not fully ADA accessible,23.473958279437717,11,0,285,ADA infrastructure improvement
+404,28 St,M,Not fully ADA accessible,23.357061500056453,0,1,286,ADA infrastructure improvement
+439,125 St,M,Not fully ADA accessible,22.12699904602582,2,3,287,ADA infrastructure improvement
+242,Fort Hamilton Pkwy,Bk,Not fully ADA accessible,20.878359541564393,6,4,288,ADA infrastructure improvement
+613,Lexington Av/59 St,M,Not fully ADA accessible,17.78462769617188,2,0,289,ADA infrastructure improvement
+122,Graham Av,Bk,Not fully ADA accessible,14.492683459720691,0,0,290,ADA infrastructure improvement
+241,15 St-Prospect Park,Bk,Not fully ADA accessible,14.196998510097991,2,3,291,ADA infrastructure improvement
+284,Nassau Av,Bk,Not fully ADA accessible,13.613561040656826,3,1,292,ADA infrastructure improvement
+124,Montrose Av,Bk,Not fully ADA accessible,13.241913527916184,0,0,293,ADA infrastructure improvement
+623,Canal St,M,Not fully ADA accessible,13.136717180034946,2,1,294,ADA infrastructure improvement
+340,Grand Army Plaza,Bk,Not fully ADA accessible,11.219255868998461,4,2,295,ADA infrastructure improvement
+199,Broad Channel,Q,Not fully ADA accessible,9.94220694649551,0,1,296,ADA infrastructure improvement
+409,Spring St,M,Not fully ADA accessible,9.847109450356545,3,1,297,ADA infrastructure improvement
+316,50 St,M,Not fully ADA accessible,7.169415940320734,1,0,298,ADA infrastructure improvement
+160,72 St,M,Not fully ADA accessible,5.964857902899533,2,1,299,ADA infrastructure improvement
+333,Wall St,M,Not fully ADA accessible,2.282380148707562,0,0,300,ADA infrastructure improvement
+17,Prince St,M,Not fully ADA accessible,2.028168593863006,2,0,301,ADA infrastructure improvement
+260,75 Av,Q,Not fully ADA accessible,1.2639731655955546,1,0,302,ADA infrastructure improvement
+107,Broad St,M,Not fully ADA accessible,0.9647919406447102,0,0,303,ADA infrastructure improvement
+323,Christopher St-Stonewall,M,Not fully ADA accessible,0.7422069531915811,0,0,304,ADA infrastructure improvement
+407,Astor Pl,M,Not fully ADA accessible,0.6682749775780066,1,0,305,ADA infrastructure improvement
+397,86 St,M,Not fully ADA accessible,0.3032702235462541,4,0,306,ADA infrastructure improvement
+602,14 St-Union Sq,M,Not fully ADA accessible,0.18297105469637218,1,0,307,ADA infrastructure improvement
+16,8 St-NYU,M,Not fully ADA accessible,0.18297105469637218,1,0,308,ADA infrastructure improvement
+118,3 Av,M,Not fully ADA accessible,0.18297105469637218,1,0,309,ADA infrastructure improvement
+10,49 St,M,Not fully ADA accessible,0.10259935250815153,1,0,310,ADA infrastructure improvement
+413,Wall St,M,Not fully ADA accessible,0.03687633909635568,0,0,311,ADA infrastructure improvement
+22,Rector St,M,Not fully ADA accessible,0.02944382787090337,0,0,312,ADA infrastructure improvement
+635,Whitehall St-South Ferry,M,Not fully ADA accessible,0.029031366694057485,0,0,313,ADA infrastructure improvement
+277,7 Av,M,Not fully ADA accessible,0.000570736554223386,0,0,314,ADA infrastructure improvement
+276,5 Av/53 St,M,Not fully ADA accessible,0.0,3,0,315,ADA infrastructure improvement
+319,28 St,M,Not fully ADA accessible,0.0,0,0,316,ADA infrastructure improvement
+320,23 St,M,Not fully ADA accessible,0.0,0,0,317,ADA infrastructure improvement
+164,34 St-Penn Station,M,ADA accessible + elevator < 95%,0.0,1,0,318,Elevator reliability improvement
+165,23 St,M,Not fully ADA accessible,0.0,0,0,319,ADA infrastructure improvement
+624,Cortlandt St,M,Not fully ADA accessible,0.0,0,0,320,ADA infrastructure improvement
+321,18 St,M,Not fully ADA accessible,0.0,0,0,321,ADA infrastructure improvement
+329,Rector St,M,Not fully ADA accessible,0.0,0,0,322,ADA infrastructure improvement
+20,City Hall,M,Not fully ADA accessible,0.0,0,0,323,ADA infrastructure improvement
+13,28 St,M,Not fully ADA accessible,0.0,0,0,324,ADA infrastructure improvement
+609,42 St-Bryant Pk,M,Not fully ADA accessible,0.0,2,0,325,ADA infrastructure improvement
+228,23 St,M,Not fully ADA accessible,0.0,0,0,326,ADA infrastructure improvement
+14,23 St,M,Not fully ADA accessible,0.0,0,0,327,ADA infrastructure improvement
+611,Times Sq-42 St,M,ADA accessible + elevator < 95%,0.0,1,0,328,Elevator reliability improvement
+8,5 Av/59 St,M,Not fully ADA accessible,0.0,0,0,329,ADA infrastructure improvement
